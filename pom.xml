@@ -118,7 +118,7 @@
         </executions>
         <configuration>
           <skip>false</skip>
-          <imageName>hello-world</imageName>
+          <imageName>simple-cli</imageName>
           <mainClass>uk.co.chrisbibby.Main</mainClass>
           <buildArgs>
             --no-fallback
